@@ -1,9 +1,9 @@
-import ProfileCard from "@/components/ProfileCard";
+import GlassCard from "@/components/GlassCard";
 
 export default function Home() {
   return (
-    <main className="profile-page">
-      <ProfileCard />
+    <main className="scene">
+      <GlassCard />
     </main>
   );
 }
